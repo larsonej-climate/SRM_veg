@@ -1,0 +1,8 @@
+# Core deps only (no cartopy). Python 3.9+.
+#   python3.9 -m pip install -r requirements-core.txt
+xarray>=2023.1.0,<2024.1
+netCDF4>=1.6.0,<1.7
+numpy>=1.24,<2
+pandas>=2.0,<2.2
+matplotlib>=3.7,<4
+scipy>=1.10,<2

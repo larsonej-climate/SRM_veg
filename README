@@ -1,1 +1,60 @@
 Creating a project to calculate the impact to vegetation from SRM
+
+## Setup (Python 3.9 or 3.10)
+
+**Option A – Conda (recommended)**  
+Uses Python 3.10 and resolves dependencies for you. The `conda env create` step already installs the pip dependencies into the env, so you do **not** need to run `pip install -r requirements.txt` after.
+
+```bash
+cd /path/to/SRM_veg
+conda env create -f environment.yml
+conda activate glens
+```
+
+If you need to install or upgrade packages later, use the **glens** env’s Python explicitly (your shell may still point `python` at 2.7):
+
+```bash
+# Option 1: full path (always correct)
+/Users/ejl_harvard/opt/anaconda3/envs/glens/bin/python -m pip install -r requirements.txt
+
+# Option 2: conda run (no need to activate)
+conda run -n glens python -m pip install -r requirements.txt
+```
+
+Check which Python you’re using: `which python` and `python --version` after `conda activate glens`. If you see Python 2.7, use Option 1 or 2 above.
+
+**Run the analysis** (use the glens env's Python so you don't hit 2.7):
+
+```bash
+cd /Users/ejl_harvard/SRM_veg
+/Users/ejl_harvard/opt/anaconda3/envs/glens/bin/python run_analysis.py
+```
+
+**Option B – Pip with existing Python 3.9+**  
+If your default `python3` is 2.7, use the interpreter you want (e.g. Anaconda’s):
+
+```bash
+cd /path/to/SRM_veg
+# Example: Anaconda Python 3.9
+~/opt/anaconda3/bin/python3.9 -m pip install -r requirements.txt
+# Or after conda activate base:
+python -m pip install -r requirements.txt
+```
+
+**Option C – Editable install (pyproject.toml)**  
+Requires Python 3.9–3.12:
+
+```bash
+conda activate glens   # or use a 3.9+ interpreter
+pip install -e .
+```
+
+Optional (global map projection): `pip install cartopy`
+
+**Option D – venv with Python 3.9+**
+
+```bash
+python3.9 -m venv .venv
+source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```

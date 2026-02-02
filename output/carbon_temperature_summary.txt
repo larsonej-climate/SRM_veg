@@ -1,0 +1,11 @@
+Carbon (NEE-based)
+  mean_nee_baseline_gCm2s: -3.749067047920107e-07
+  mean_nee_2100_gCm2s: -4.0525236499888706e-07
+  flux_diff_gtc_per_yr: 0.20172276917862403
+  net_change_sequestered_gtc_2091_2100: 2.0172276917862404
+
+Temperature feedback
+  delta_gtc: 2.0172276917862404
+  equivalent_delta_CO2_ppm: -0.951522496125585
+  radiative_forcing_W_per_m2: -0.0127266133856797
+  equivalent_temperature_change_degC: -0.010318875718118676

@@ -1,0 +1,9 @@
+# Resolved for Python 3.9 and 3.10. Install with the correct Python:
+#   conda activate glens && python -m pip install -r requirements.txt
+#   (Using "python -m pip" ensures you don't use Python 2.7's pip by mistake.)
+xarray>=2023.1.0,<2024.1
+netCDF4>=1.6.0,<1.7
+numpy>=1.24,<2
+pandas>=2.0,<2.2
+matplotlib>=3.7,<4
+scipy>=1.10,<2

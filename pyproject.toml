@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "srm-veg"
+version = "0.1.0"
+description = "GLENS vegetation & radiation analysis"
+readme = "README"
+requires-python = ">=3.9,<3.13"
+dependencies = [
+    "xarray>=2023.1.0,<2024.1",
+    "netCDF4>=1.6.0,<1.7",
+    "numpy>=1.24,<2",
+    "pandas>=2.0,<2.2",
+    "matplotlib>=3.7,<4",
+    "scipy>=1.10,<2",
+]
+
+[project.optional-dependencies]
+maps = ["cartopy>=0.22"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["glens*"]
